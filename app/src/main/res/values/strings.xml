@@ -1,0 +1,121 @@
+<resources>
+    <string name="app_name">VolumeX</string>
+    <string name="app_full_name">VolumeX – Volume Controller</string>
+    <string name="app_tagline">Your Volume, Your Control.</string>
+    <string name="app_version">1.0.0</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_presets">Presets</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Home -->
+    <string name="media_volume_label">Media Volume</string>
+    <string name="volume_up">Volume up</string>
+    <string name="volume_down">Volume down</string>
+    <string name="mute">Mute</string>
+    <string name="unmute">Unmute</string>
+    <string name="muted_status">Muted</string>
+    <string name="all_controls_section">All Audio Streams</string>
+    <string name="open_settings_desc">Open settings</string>
+    <string name="volumex_logo_desc">VolumeX logo</string>
+    <string name="quick_actions_label">Quick Controls</string>
+    <string name="floating_button_label">Floating Button</string>
+    <string name="notification_controls_label">Notification Bar</string>
+    <string name="dnd_restricted_message">Do Not Disturb is active. Android limits ringer/notification changes without permission.</string>
+    <string name="call_stream_restricted_hint">Call volume may only be adjustable during an active voice call on this device.</string>
+    <string name="stream_linked_hint">Linked with Ringtone volume on this Android version.</string>
+    <string name="fixed_volume_hint">System volume is fixed or managed by an external audio device.</string>
+
+    <!-- Streams -->
+    <string name="stream_media">Media</string>
+    <string name="stream_ringtone">Ringtone</string>
+    <string name="stream_notification">Notification</string>
+    <string name="stream_alarm">Alarm</string>
+    <string name="stream_system">System</string>
+    <string name="stream_call">Call</string>
+
+    <string name="stream_media_desc">Music, videos, games</string>
+    <string name="stream_ringtone_desc">Incoming calls</string>
+    <string name="stream_notification_desc">Alerts and messages</string>
+    <string name="stream_alarm_desc">Alarms and timers</string>
+    <string name="stream_system_desc">Touch and UI sounds</string>
+    <string name="stream_call_desc">Voice call earpiece</string>
+
+    <!-- Presets -->
+    <string name="presets_title">Volume Presets</string>
+    <string name="presets_subtitle">Apply balanced sound profiles in one tap</string>
+    <string name="apply_preset">Apply</string>
+    <string name="applied_preset">Applied</string>
+    <string name="create_preset">New Preset</string>
+    <string name="save_current">Save Current</string>
+    <string name="edit_preset">Edit Preset</string>
+    <string name="delete_preset">Delete Preset</string>
+    <string name="preset_name_hint">Preset name</string>
+    <string name="preset_desc_hint">Short description</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="custom_presets_section">Your Presets</string>
+    <string name="default_presets_section">Built-in Profiles</string>
+    <string name="empty_custom_presets">No custom presets yet. Tap New Preset to save your preferred volume mix.</string>
+    <string name="dnd_notice_banner">Presets never change Do Not Disturb without your explicit permission.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_controller">Controller</string>
+    <string name="settings_notifications">Notifications</string>
+    <string name="settings_other">Other</string>
+    <string name="theme_label">Theme</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_system">System</string>
+    <string name="floating_controller_title">Floating Controller</string>
+    <string name="floating_controller_desc">Draggable volume button over other apps</string>
+    <string name="floating_size_title">Button Size</string>
+    <string name="floating_opacity_title">Button Opacity</string>
+    <string name="vibration_feedback_title">Vibration Feedback</string>
+    <string name="vibration_feedback_desc">Subtle haptic pulse on volume button taps</string>
+    <string name="persistent_notification_title">Persistent Notification</string>
+    <string name="persistent_notification_desc">Keep volume controls in the notification shade</string>
+    <string name="notification_controls_setting_title">Notification Controls</string>
+    <string name="notification_controls_setting_desc">Show +, -, and mute buttons inside notification</string>
+    <string name="tile_instructions_title">Quick Settings Tile</string>
+    <string name="tile_instructions_desc">How to add VolumeX to your pull-down shade</string>
+    <string name="reset_settings_title">Reset Settings</string>
+    <string name="reset_settings_desc">Restore default preferences (keeps custom presets option)</string>
+    <string name="privacy_policy_title">Privacy Policy</string>
+    <string name="about_title">About VolumeX</string>
+    <string name="app_version_title">App Version</string>
+    <string name="grant_permission">Grant Permission</string>
+    <string name="open_app_settings">Open Settings</string>
+    <string name="close">Close</string>
+
+    <!-- Notification & Service -->
+    <string name="notification_channel_name">VolumeX Controls</string>
+    <string name="notification_channel_desc">Persistent quick volume controls for devices without working physical buttons.</string>
+    <string name="notification_title">VolumeX Control</string>
+    <string name="floating_overlay_channel_title">VolumeX is active</string>
+    <string name="tile_label">VolumeX</string>
+    <string name="tile_subtitle_format">Media %1$d%%</string>
+
+    <!-- Permissions -->
+    <string name="overlay_permission_title">Display Over Other Apps</string>
+    <string name="overlay_permission_explanation">VolumeX needs the \"Display over other apps\" permission to show the draggable floating volume button above other apps. It never reads screen content or captures touches outside the button.</string>
+    <string name="overlay_permission_denied">Overlay permission is off. To enable it later, open Android Settings → Apps → VolumeX → Display over other apps.</string>
+    <string name="notification_permission_title">Notification Permission</string>
+    <string name="notification_permission_explanation">VolumeX uses notification permission to display the optional quick volume control bar and keep the floating controller running reliably on Android 13 and newer.</string>
+    <string name="notification_permission_denied">Notification permission is denied. Enable notifications in Android Settings to use persistent controls.</string>
+    <string name="dnd_permission_title">Do Not Disturb Access</string>
+    <string name="dnd_permission_explanation">Android prevented changing the ringer or notification volume because Do Not Disturb is active. You can grant Do Not Disturb access if you want VolumeX to switch into Silent mode.</string>
+
+    <!-- Dialogs -->
+    <string name="tile_guide_title">Add Quick Settings Tile</string>
+    <string name="tile_guide_body">1. Swipe down twice from the top of your screen to open Quick Settings.\n2. Tap the Edit (pencil) icon.\n3. Find the \"VolumeX\" tile under unused tiles.\n4. Drag it into your active Quick Settings area.\n5. Tap VolumeX anytime to open the compact volume panel.</string>
+    <string name="privacy_policy_body">VolumeX works 100% offline.\n\n• No internet connection required.\n• No accounts, sign-in, or analytics.\n• No ads or trackers.\n• No access to contacts, camera, microphone, location, or files.\n• All presets and settings stay strictly on your device.</string>
+    <string name="about_body">VolumeX – Volume Controller\nYour Volume, Your Control.\n\nBuilt as a lightweight, reliable replacement for broken or hard-to-reach physical volume buttons using native Android AudioManager, Overlay, Notification, and Quick Settings Tile APIs.</string>
+    <string name="reset_confirm_title">Reset Settings?</string>
+    <string name="reset_confirm_body">This restores theme, floating button size/opacity, vibration, and notification toggles back to their defaults.</string>
+    <string name="reset">Reset</string>
+</resources>

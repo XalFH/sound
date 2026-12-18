@@ -1,0 +1,6 @@
+{
+  "name": "VolumeX",
+  "description": "Minimal offline volume controller with real AudioManager sliders, floating overlay, persistent notification controls, Quick Settings tile, and presets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

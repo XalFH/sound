@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="volumex_primary">#5B5FEF</color>
+    <color name="volumex_secondary">#8589FF</color>
+    <color name="volumex_background">#F7F8FC</color>
+    <color name="volumex_surface">#FFFFFF</color>
+    <color name="volumex_text_primary">#171923</color>
+    <color name="volumex_text_secondary">#777B89</color>
+    <color name="volumex_success">#20B779</color>
+    <color name="volumex_border">#EAECF2</color>
+    <color name="ic_launcher_bg">#4F58F1</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+</resources>
